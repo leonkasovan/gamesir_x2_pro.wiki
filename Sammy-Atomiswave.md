@@ -4,7 +4,8 @@ Emulator Latest Direct Download: [v2.1-56 date 2023-03-31](https://flycast-build
 BIOS: [awbios.zip](https://archive.org/download/projeto-launchbox-pack-demul-roms/Sammy%20Atomiswave/awbios.zip)  
 Put file `awbios.zip` in the same folder with roms.  
 
-ROM: Projecto Sammy Atomiswave [(link)](https://archive.org/download/projeto-launchbox-pack-demul-roms/Sammy%20Atomiswave/)  
+ROM:  
+Projecto Sammy Atomiswave [(link)](https://archive.org/download/projeto-launchbox-pack-demul-roms/Sammy%20Atomiswave/)  
 
-Youtube:  
-https://www.youtube.com/watch?v=efWjxULTIfg
+Video:  
+The Sammy Atomiswave Project - All 27 Games (Arcade Board/Hardware) via [youtube](https://www.youtube.com/watch?v=efWjxULTIfg)  
