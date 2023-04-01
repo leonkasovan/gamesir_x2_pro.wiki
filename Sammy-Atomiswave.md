@@ -5,3 +5,6 @@ BIOS: [awbios.zip](https://archive.org/download/projeto-launchbox-pack-demul-rom
 Put file `awbios.zip` in the same folder with roms.  
 
 ROM: Projecto Sammy Atomiswave [(link)](https://archive.org/download/projeto-launchbox-pack-demul-roms/Sammy%20Atomiswave/)  
+
+Youtube:  
+https://www.youtube.com/watch?v=efWjxULTIfg
